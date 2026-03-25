@@ -1,0 +1,91 @@
+%!PS
+<< /PageSize [612 792]
+>> setpagedevice
+/putcir {moveto 0 360 arc} def
+/ellipse {
+	gsave
+	1 setgray
+	7 dict begin
+	/endangle exch def
+	/startangle exch def
+	/yradius exch def
+	/xradius exch def
+	/yC exch def
+	/xC exch def
+	/savematrix matrix currentmatrix def % save current transformation matrix
+	xC yC translate
+	xradius yradius scale
+	0 0 1 startangle endangle arc fill
+	savematrix setmatrix
+	end
+	grestore
+} def
+/showcenter {moveto dup stringwidth pop -2 div -2.5 rmoveto show} def
+/drawline {moveto lineto} def
+
+306 300 translate
+%%306 20 translate  %% to start from bottom
+
+gsave
+1.5 setlinewidth
+36 0 72 12 drawline
+0 12 72 36 drawline
+0 36 72 60 drawline
+0 60 54 78 drawline
+stroke
+[2 2] 0 setdash
+1.2 setlinewidth
+36 0 0 36 drawline
+54 6 0 60 drawline
+72 12 18 66 drawline
+72 36 36 72 drawline
+72 60 54 78 drawline
+stroke
+[1 1] 0 setdash
+1 0 0 setrgbcolor
+0 12 0 60 drawline
+18 18 18 66 drawline
+36 0 36 72 drawline
+54 6 54 78 drawline
+72 12 72 60 drawline
+stroke
+grestore
+0 setgray
+/Times-Roman findfont
+8 scalefont setfont
+
+newpath 36 0 5 4 0 360 ellipse
+(T) 36 0 showcenter
+newpath 54 6 5 4 0 360 ellipse
+(I) 54 6 showcenter
+newpath 72 12 5 4 0 360 ellipse
+(E) 72 12 showcenter
+newpath 0 12 5 4 0 360 ellipse
+(E) 0 12 showcenter
+newpath 18 18 5 4 0 360 ellipse
+(N) 18 18 showcenter
+newpath 36 24 5 4 0 360 ellipse
+(V) 36 24 showcenter
+newpath 54 30 5 4 0 360 ellipse
+(K) 54 30 showcenter
+newpath 72 36 5 4 0 360 ellipse
+(A) 72 36 showcenter
+newpath 0 36 5 4 0 360 ellipse
+(A) 0 36 showcenter
+newpath 18 42 5 4 0 360 ellipse
+(K) 18 42 showcenter
+newpath 36 48 5 4 0 360 ellipse
+(I) 36 48 showcenter
+newpath 54 54 5 4 0 360 ellipse
+(Q) 54 54 showcenter
+newpath 72 60 5 4 0 360 ellipse
+(D) 72 60 showcenter
+newpath 0 60 5 4 0 360 ellipse
+(D) 0 60 showcenter
+newpath 18 66 5 4 0 360 ellipse
+(K) 18 66 showcenter
+newpath 36 72 5 4 0 360 ellipse
+(E) 36 72 showcenter
+newpath 54 78 5 4 0 360 ellipse
+(G) 54 78 showcenter
+showpage
