@@ -62,7 +62,7 @@ draw_helix_lattice_matplotlib(
 	resids_list,
 	aa_map=aa_map,
 	sockets=filtered_ks,
-	out_path="helix_id_lattice.png"
+	out_path="helix_id_lattice2.png"
 )
 	
 	
